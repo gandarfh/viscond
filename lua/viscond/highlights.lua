@@ -28,9 +28,9 @@ local highlights = {
   Visual = { fg = C.fg, bg = C.dark_blue },
   VisualNOS = { bg = C.alt_bg },
   WarningMsg = { fg = C.error_red, bg = C.bg },
-  DiffAdd = { fg = C.alt_bg, bg = C.sign_add },
-  DiffChange = { fg = C.alt_bg, bg = C.sign_change, style = "underline" },
-  DiffDelete = { fg = C.alt_bg, bg = C.sign_delete },
+  DiffAdd = { bg = C.sign_add },
+  DiffChange = { bg = C.ai_change },
+  DiffDelete = { bg = C.sign_delete },
   QuickFixLine = { bg = C.ui2_blue },
   PmenuSbar = { bg = C.alt_bg },
   PmenuThumb = { bg = C.bg },
@@ -95,6 +95,10 @@ local highlights = {
   TabLine = { fg = C.light_gray, bg = C.alt_bg },
   TabLineSel = { fg = C.white, bg = C.alt_bg },
   TabLineFill = { fg = C.alt_bg, bg = C.alt_bg },
+  SidekickDiffContext = { bg = C.ai_change },
+  SidekickDiffAdd = { bg = C.ai_add },
+  SidekickDiffDelete = { bg = C.ai_delete },
+
 }
 
 return highlights

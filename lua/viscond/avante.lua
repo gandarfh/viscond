@@ -55,7 +55,7 @@ local Avante = {
   AvanteConflictCurrent = { fg = C.fg, bg = C.sign_delete },
   AvanteConflictCurrentLabel = { fg = C.red },
 
-  AvanteConflictIncoming = { fg = C.bg, bg = C.sign_change, style = "bold" },
+  AvanteConflictIncoming = { bg = C.ai_change },
   AvanteConflictIncomingLabel = { fg = C.blue },
 
   -- Deletion States

@@ -10,7 +10,7 @@ local util = require("viscond.util")
 Config = require("viscond.config")
 C = require("viscond.palette")
 local highlights = require("viscond.highlights")
-local avante = require("viscond.avante")
+-- local avante = require("viscond.avante")
 local Treesitter = require("viscond.Treesitter")
 local markdown = require("viscond.markdown")
 local Whichkey = require("viscond.Whichkey")
@@ -36,7 +36,7 @@ local Misc = require("viscond.Misc")
 
 local skeletons = {
 	highlights,
-	avante,
+	-- avante,
 	Treesitter,
 	markdown,
 	Whichkey,
