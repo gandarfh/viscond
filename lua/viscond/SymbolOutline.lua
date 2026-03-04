@@ -1,6 +1,6 @@
 local SymbolOutline = {
   SymbolsOutlineConnector = { fg = C.gray, },
-  FocusedSymbol = { bg = "#36383F", },
+  FocusedSymbol = { bg = C.focused_symbol_bg, },
 }
 
 return SymbolOutline
