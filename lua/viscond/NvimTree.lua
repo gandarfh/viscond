@@ -1,6 +1,6 @@
 local NvimTree = {
   NvimTreeFolderIcon = { fg = C.folder_blue, },
-  NvimTreeIndentMarker = { fg = "#c5c5c5", },
+  NvimTreeIndentMarker = { fg = C.indent_marker, },
   NvimTreeNormal = { fg = C.light_gray, bg = C.bg, },
   NvimTreeVertSplit = { fg = C.alt_bg, bg = C.alt_bg, },
   NvimTreeFolderName = { fg = C.folder_blue, },
@@ -11,7 +11,7 @@ local NvimTree = {
   NvimTreeSpecialFile = { fg = C.orange, },
   NvimTreeEndOfBuffer = { fg = C.tree_gray, },
   NvimTreeCursorLine = { fg = C.white, bg = C.dark, },
-  NvimTreeGitignoreIcon = { fg = "#E64A19", },
+  NvimTreeGitignoreIcon = { fg = C.gitignore_icon, },
   NvimTreeGitStaged = { fg = C.tree_sign_add, },
   NvimTreeGitNew = { fg = C.tree_sign_add, },
   NvimTreeGitRenamed = { fg = C.tree_sign_add, },
@@ -20,7 +20,7 @@ local NvimTree = {
   NvimTreeGitDirty = { fg = C.tree_sign_change, },
   NvimTreeSymlink = { fg = C.cyan, },
   NvimTreeRootFolder = { fg = C.fg, style = "bold", },
-  NvimTreeExecFile = { fg = "#9FBA89", },
+  NvimTreeExecFile = { fg = C.exec_file, },
 }
 
 return NvimTree

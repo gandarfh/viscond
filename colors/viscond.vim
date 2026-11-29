@@ -1,6 +1,7 @@
 " Author: Gandarfh <jgdsantosferreira@gmail.com>
 
 lua << EOF
+vim.o.background = "dark"
 package.loaded['viscond'] = nil
 package.loaded['viscond.highlights'] = nil
 package.loaded['viscond.Treesitter'] = nil
@@ -25,6 +26,9 @@ package.loaded['viscond.Packer'] = nil
 package.loaded['viscond.SymbolOutline'] = nil
 package.loaded['viscond.Notify'] = nil
 package.loaded['viscond.Misc'] = nil
+package.loaded['viscond.palette'] = nil
+package.loaded['viscond.config'] = nil
+package.loaded['viscond.util'] = nil
 
 require("viscond")
 EOF
