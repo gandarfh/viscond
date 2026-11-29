@@ -1,0 +1,30 @@
+# viscond-light, terminal colors in Ghostty theme format.
+# Generated from lua/viscond/palette.lua. Also importable into Rex and other
+# terminals that read Ghostty themes.
+
+background = #ede9e3
+foreground = #37352f
+cursor-color = #37352f
+cursor-text = #ede9e3
+selection-background = #c8d8e8
+selection-foreground = #37352f
+
+# black, red, green, yellow, blue, magenta, cyan, white
+palette = 0=#37352f
+palette = 1=#c04050
+palette = 2=#6a8a20
+palette = 3=#8a7020
+palette = 4=#3a6bc5
+palette = 5=#a04878
+palette = 6=#2a8a8a
+palette = 7=#8a8478
+
+# bright variants
+palette = 8=#9a9488
+palette = 9=#d03030
+palette = 10=#5a7a18
+palette = 11=#a08020
+palette = 12=#0070c0
+palette = 13=#8060a0
+palette = 14=#1a6090
+palette = 15=#5a564e
