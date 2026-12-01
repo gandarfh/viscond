@@ -62,6 +62,12 @@ function M.load(opts)
       vim.api.nvim_set_hl(0, group, spec)
     end
   end
+
+  if cfg.terminal_colors then
+    for i, color in ipairs(require("viscond.palette").ansi[variant]) do
+      vim.g["terminal_color_" .. (i - 1)] = color
+    end
+  end
 end
 
 return M

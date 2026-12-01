@@ -127,4 +127,20 @@ local M = {
   },
 }
 
+-- Cores ANSI 0-15 (black, red, green, yellow, blue, magenta, cyan, white e as
+-- versões bright). Usadas em vim.g.terminal_color_* e pelos temas de terminal
+-- gerados por extras/generate.lua.
+M.ansi = {
+  dark = {
+    "#1a1a1a", "#e06c75", "#98b44b", "#e5c07b", "#709aed", "#d16d9e", "#56b6c2", "#abb2bf",
+    "#808080", "#f44747", "#b5cea8", "#ffcc66", "#4fc1ff", "#b180d7", "#9cdcfe", "#d8dee9",
+  },
+  -- No claro a ordem de luminosidade é 0 < 8 < 7 < 15 (do mais escuro ao mais
+  -- claro), todas legíveis sobre o fundo.
+  light = {
+    "#37352f", "#c04050", "#6a8a20", "#8a7020", "#3a6bc5", "#a04878", "#2a8a8a", "#7a7468",
+    "#6a645a", "#d03030", "#5a7a18", "#a08020", "#0070c0", "#8060a0", "#1a6090", "#8a8478",
+  },
+}
+
 return M
