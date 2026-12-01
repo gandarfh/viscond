@@ -1,0 +1,36 @@
+-- nvim-dap (nomes usados em sign_define) e nvim-dap-ui.
+return function(c, o)
+  return {
+    DapBreakpoint = { fg = c.error_red },
+    DapBreakpointCondition = { fg = c.warning_orange },
+    DapBreakpointRejected = { fg = c.gray },
+    DapLogPoint = { fg = c.hint_blue },
+    DapStopped = { fg = c.success_green },
+    DapStoppedLine = { bg = c.ai_add },
+
+    DapUIScope = { fg = c.cyan },
+    DapUIType = { fg = c.magenta },
+    DapUIModifiedValue = { fg = c.orange, bold = true },
+    DapUIDecoration = { fg = c.context },
+    DapUIThread = { fg = c.green },
+    DapUIStoppedThread = { fg = c.cyan },
+    DapUISource = { fg = c.blue },
+    DapUILineNumber = { fg = c.context },
+    DapUIFloatBorder = { link = "FloatBorder" },
+    DapUIWatchesEmpty = { fg = c.gray },
+    DapUIWatchesValue = { fg = c.green },
+    DapUIWatchesError = { fg = c.error_red },
+    DapUIBreakpointsPath = { fg = c.cyan },
+    DapUIBreakpointsInfo = { fg = c.green },
+    DapUIBreakpointsCurrentLine = { fg = c.green, bold = true },
+    DapUIStepOver = { fg = c.blue },
+    DapUIStepInto = { fg = c.blue },
+    DapUIStepBack = { fg = c.blue },
+    DapUIStepOut = { fg = c.blue },
+    DapUIStop = { fg = c.error_red },
+    DapUIPlayPause = { fg = c.success_green },
+    DapUIRestart = { fg = c.success_green },
+    DapUIUnavailable = { fg = c.gray },
+    DapUIWinSelect = { fg = c.orange, bold = true },
+  }
+end

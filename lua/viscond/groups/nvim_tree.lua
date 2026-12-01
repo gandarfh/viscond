@@ -1,0 +1,25 @@
+return function(c, o)
+  return {
+    NvimTreeNormal = { fg = c.light_gray, bg = c.bg_normal },
+    NvimTreeWinSeparator = { fg = c.alt_bg, bg = c.alt_bg },
+    NvimTreeEndOfBuffer = { fg = c.tree_gray },
+    NvimTreeCursorLine = { fg = c.white, bg = c.dark },
+    NvimTreeRootFolder = { fg = c.fg, bold = true },
+    NvimTreeFolderIcon = { fg = c.folder_blue },
+    NvimTreeFolderName = { fg = c.folder_blue },
+    NvimTreeOpenedFolderName = { fg = c.folder_blue, bold = true, italic = true },
+    NvimTreeEmptyFolderName = { fg = c.gray, italic = true },
+    NvimTreeIndentMarker = { fg = c.indent_marker },
+    NvimTreeImageFile = { fg = c.light_gray },
+    NvimTreeSpecialFile = { fg = c.orange },
+    NvimTreeExecFile = { fg = c.exec_file },
+    NvimTreeSymlink = { fg = c.cyan },
+    NvimTreeGitStagedIcon = { fg = c.tree_sign_add },
+    NvimTreeGitNewIcon = { fg = c.tree_sign_add },
+    NvimTreeGitRenamedIcon = { fg = c.tree_sign_add },
+    NvimTreeGitDeletedIcon = { fg = c.sign_delete },
+    NvimTreeGitMergeIcon = { fg = c.tree_sign_change },
+    NvimTreeGitDirtyIcon = { fg = c.tree_sign_change },
+    NvimTreeGitIgnoredIcon = { fg = c.context, italic = true },
+  }
+end

@@ -1,11 +1,10 @@
-local palettes = {
+local M = {
   dark = {
     fg = "#abb2bf",
     bg = "#090909",
     alt_bg = "#090909",
     dark = "#1a1a1a",
     accent = "#BBBBBB",
-    popup_back = "#2D2D30",
     search_orange = "#613214",
     search_blue = "#5e81ac",
     white = "#D8DEE9",
@@ -24,7 +23,6 @@ local palettes = {
     light_green = "#B5CEA8",
     red = "#e06c75",
     orange = "#D19A66",
-    light_red = "#D16969",
     yellow = "#E5C07B",
     light_yellow = "#F8F1D2",
     yellow_orange = "#D7BA7D",
@@ -47,7 +45,6 @@ local palettes = {
     success_green = "#14C50B",
     purple_test = "#ff007c",
     cyan_test = "#00dfff",
-    ui_blue = "#264F78",
     ui2_blue = "#042E48",
     ui3_blue = "#0195F7",
     ui4_blue = "#75BEFF",
@@ -56,11 +53,14 @@ local palettes = {
     notify_error_border = "#8A1F1F",
     notify_warn_border = "#79491D",
     notify_trace_border = "#4F3552",
-    gps_bg = "#1d1d1d",
+    notify_info_border = "#264F78",
     indent_marker = "#c5c5c5",
-    gitignore_icon = "#E64A19",
     exec_file = "#9FBA89",
-    focused_symbol_bg = "#36383F",
+    bg_highlight = "#121212",
+    nontext = "#5c6370",
+    diff_text = "#24505e",
+    diff_add_inline = "#2b4520",
+    diff_delete_inline = "#4d2a2a",
   },
   light = {
     fg = "#37352f",
@@ -68,11 +68,10 @@ local palettes = {
     alt_bg = "#e3dfd9",
     dark = "#d5d1cb",
     accent = "#5a564e",
-    popup_back = "#e3dfd9",
     search_orange = "#e8c088",
     search_blue = "#b8d0e8",
     white = "#37352f",
-    gray = "#9a9488",
+    gray = "#756f63",
     dark_gray = "#c5bdb0",
     context = "#8a8478",
     light_gray = "#5a564e",
@@ -87,7 +86,6 @@ local palettes = {
     light_green = "#5a7a18",
     red = "#c04050",
     orange = "#a06830",
-    light_red = "#b04040",
     yellow = "#8a7020",
     light_yellow = "#5a5030",
     yellow_orange = "#907040",
@@ -110,22 +108,39 @@ local palettes = {
     success_green = "#108a10",
     purple_test = "#d0007a",
     cyan_test = "#0090b0",
-    ui_blue = "#c0d4e8",
     ui2_blue = "#d0e0f0",
     ui3_blue = "#0070c0",
     ui4_blue = "#3a6bc5",
-    ui_orange = "#c09030",
+    ui_orange = "#946a1c",
     ui_purple = "#8060a0",
     notify_error_border = "#c04050",
     notify_warn_border = "#a06830",
     notify_trace_border = "#8060a0",
-    gps_bg = "#e3dfd9",
+    notify_info_border = "#3a6bc5",
     indent_marker = "#b0a898",
-    gitignore_icon = "#c04820",
     exec_file = "#6a8a20",
-    focused_symbol_bg = "#d5d1cb",
+    bg_highlight = "#e5e1da",
+    nontext = "#8f887b",
+    diff_text = "#b5d0e2",
+    diff_add_inline = "#bcd8a8",
+    diff_delete_inline = "#ecc0b8",
   },
 }
 
-local bg = vim.o.background or "dark"
-return palettes[bg] or palettes.dark
+-- Cores ANSI 0-15 (black, red, green, yellow, blue, magenta, cyan, white e as
+-- versões bright). Usadas em vim.g.terminal_color_* e pelos temas de terminal
+-- gerados por extras/generate.lua.
+M.ansi = {
+  dark = {
+    "#1a1a1a", "#e06c75", "#98b44b", "#e5c07b", "#709aed", "#d16d9e", "#56b6c2", "#abb2bf",
+    "#808080", "#f44747", "#b5cea8", "#ffcc66", "#4fc1ff", "#b180d7", "#9cdcfe", "#d8dee9",
+  },
+  -- No claro a ordem de luminosidade é 0 < 8 < 7 < 15 (do mais escuro ao mais
+  -- claro), todas legíveis sobre o fundo.
+  light = {
+    "#37352f", "#c04050", "#6a8a20", "#8a7020", "#3a6bc5", "#a04878", "#2a8a8a", "#7a7468",
+    "#6a645a", "#d03030", "#5a7a18", "#a08020", "#0070c0", "#8060a0", "#1a6090", "#8a8478",
+  },
+}
+
+return M
