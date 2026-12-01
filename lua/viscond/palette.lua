@@ -61,6 +61,11 @@ local M = {
     gitignore_icon = "#E64A19",
     exec_file = "#9FBA89",
     focused_symbol_bg = "#36383F",
+    bg_highlight = "#121212",
+    nontext = "#5c6370",
+    diff_text = "#24505e",
+    diff_add_inline = "#2b4520",
+    diff_delete_inline = "#4d2a2a",
   },
   light = {
     fg = "#37352f",
@@ -72,7 +77,7 @@ local M = {
     search_orange = "#e8c088",
     search_blue = "#b8d0e8",
     white = "#37352f",
-    gray = "#9a9488",
+    gray = "#756f63",
     dark_gray = "#c5bdb0",
     context = "#8a8478",
     light_gray = "#5a564e",
@@ -124,6 +129,11 @@ local M = {
     gitignore_icon = "#c04820",
     exec_file = "#6a8a20",
     focused_symbol_bg = "#d5d1cb",
+    bg_highlight = "#e5e1da",
+    nontext = "#8f887b",
+    diff_text = "#b5d0e2",
+    diff_add_inline = "#bcd8a8",
+    diff_delete_inline = "#ecc0b8",
   },
 }
 
