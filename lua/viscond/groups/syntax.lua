@@ -105,7 +105,5 @@ return function(c, o)
     SniprunFloatingWinOk = { fg = c.hint_blue },
     SniprunVirtualTextErr = { fg = c.error_red },
     SniprunFloatingWinErr = { fg = c.error_red },
-    CompeDocumentation = { bg = c.alt_bg },
-    DapBreakpoint = { fg = c.error_red },
   }
 end

@@ -1,32 +1,13 @@
 return function(c, o)
-  return {
-    CmpItemAbbrDeprecated = { fg = c.gray, strikethrough = true, },
-    CmpItemAbbrMatch = { fg = c.ui3_blue, },
-    CmpItemAbbrMatchFuzzy = { fg = c.ui3_blue, },
-    CmpItemKindFunction = { fg = c.ui_purple, },
-    CmpItemKindMethod = { fg = c.ui_purple, },
-    CmpItemKindConstructor = { fg = c.ui_orange, },
-    CmpItemKindClass = { fg = c.ui_orange, },
-    CmpItemKindEnum = { fg = c.ui_orange, },
-    CmpItemKindEvent = { fg = c.ui_purple, },
-    CmpItemKindInterface = { fg = c.light_blue, },
-    CmpItemKindStruct = { fg = c.ui4_blue, },
-    CmpItemKindVariable = { fg = c.ui4_blue, },
-    CmpItemKindField = { fg = c.ui4_blue, },
-    CmpItemKindProperty = { fg = c.ui4_blue, },
-    CmpItemKindEnumMember = { fg = c.light_blue, },
-    CmpItemKindConstant = { fg = c.ui4_blue, },
-    CmpItemKindKeyword = { fg = c.fg, },
-    CmpItemKindModule = { fg = c.fg, },
-    CmpItemKindValue = { fg = c.fg, },
-    CmpItemKindUnit = { fg = c.fg, },
-    CmpItemKindText = { fg = c.fg, },
-    CmpItemKindSnippet = { fg = c.fg, },
-    CmpItemKindFile = { fg = c.fg, },
-    CmpItemKindFolder = { fg = c.fg, },
-    CmpItemKindColor = { fg = c.fg, },
-    CmpItemKindReference = { fg = c.fg, },
-    CmpItemKindOperator = { fg = c.fg, },
-    CmpItemKindTypeParameter = { fg = c.fg, },
+  local hl = {
+    CmpItemAbbr = { fg = c.light_gray },
+    CmpItemAbbrDeprecated = { fg = c.gray, strikethrough = true },
+    CmpItemAbbrMatch = { fg = c.ui3_blue },
+    CmpItemAbbrMatchFuzzy = { fg = c.ui3_blue },
+    CmpItemMenu = { fg = c.gray },
   }
+  for kind, color in pairs(require("viscond.kinds")(c)) do
+    hl["CmpItemKind" .. kind] = { fg = color }
+  end
+  return hl
 end

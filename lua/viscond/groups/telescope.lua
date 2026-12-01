@@ -1,7 +1,11 @@
 return function(c, o)
   return {
-    TelescopeSelection = { fg = c.yellow, },
-    TelescopeMatching = { bg = c.search_orange, bold = true, },
-    TelescopeBorder = { fg = c.context, bg = c.bg_normal, },
+    TelescopeBorder = { fg = c.context, bg = c.bg_normal },
+    TelescopeTitle = { fg = c.blue, bold = true },
+    TelescopePromptPrefix = { fg = c.blue },
+    TelescopeSelection = { fg = c.yellow },
+    TelescopeSelectionCaret = { fg = c.yellow },
+    TelescopeMultiSelection = { fg = c.magenta },
+    TelescopeMatching = { bg = c.search_orange, bold = true },
   }
 end

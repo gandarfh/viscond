@@ -1,0 +1,30 @@
+-- Cor por tipo de item de completion (compartilhado por nvim-cmp e blink.cmp).
+return function(c)
+  return {
+    Function = c.ui_purple,
+    Method = c.ui_purple,
+    Event = c.ui_purple,
+    Constructor = c.ui_orange,
+    Class = c.ui_orange,
+    Enum = c.ui_orange,
+    Interface = c.light_blue,
+    EnumMember = c.light_blue,
+    Struct = c.ui4_blue,
+    Variable = c.ui4_blue,
+    Field = c.ui4_blue,
+    Property = c.ui4_blue,
+    Constant = c.ui4_blue,
+    Keyword = c.fg,
+    Module = c.fg,
+    Value = c.fg,
+    Unit = c.fg,
+    Text = c.fg,
+    Snippet = c.fg,
+    File = c.fg,
+    Folder = c.fg,
+    Color = c.fg,
+    Reference = c.fg,
+    Operator = c.fg,
+    TypeParameter = c.fg,
+  }
+end
