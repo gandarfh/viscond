@@ -1,4 +1,4 @@
-local palettes = {
+local M = {
   dark = {
     fg = "#abb2bf",
     bg = "#090909",
@@ -127,5 +127,4 @@ local palettes = {
   },
 }
 
-local bg = vim.o.background or "dark"
-return palettes[bg] or palettes.dark
+return M
